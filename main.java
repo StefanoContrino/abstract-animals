@@ -1,4 +1,13 @@
 public class main {
+
+    public static void makeSwim(ISwimming animal) {
+        animal.swim();
+    }
+
+    public static void makeFly(IFlying animal) {
+        animal.fly();
+    }
+
     public static void main(String[] args) {
 
         Dog dog = new Dog();
@@ -13,17 +22,17 @@ public class main {
         dolphin.sleep();
         dolphin.sound();
         dolphin.eat();
-        dolphin.swim();
+        makeSwim(dolphin);
 
         eagle.sleep();
         eagle.sound();
         eagle.eat();
-        eagle.fly();
+        makeFly(eagle);
 
         sparrow.sleep();
         sparrow.sound();
         sparrow.eat();
-        sparrow.fly();
+        makeFly(sparrow);
     }
 
 }
